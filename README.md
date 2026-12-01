@@ -39,3 +39,4 @@ Use the Emergent **Publish** button to make Android and iOS builds. Notification
 ## Known limitations
 - The web preview cannot schedule notifications; there, dates and times are typed in instead of picked.
 - Some Android phones (aggressive battery savers) may delay or drop scheduled notifications after a force-stop.
+# newgoals2027app
