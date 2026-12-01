@@ -15,6 +15,7 @@ A minimal, offline-first Expo (React Native + TypeScript) app with exactly three
 - Android: `allowBackup: false`. Exact-alarm permissions are blocked.
 
 ## Implemented (2026-06)
+- Branding: home-screen name "Only Three"; three-ring target logo in the goal colours (icon, adaptive icon, splash, favicon).
 - 3 goal cards: editable text, colour per goal (8 colours), expand/collapse.
 - Milestones:
   - Add, edit, delete with confirmation, move up/down, mark done.
